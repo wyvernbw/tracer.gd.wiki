@@ -37,8 +37,8 @@ The `Trace` class is designed to represent trace messages with various attribute
 
 - `level: Level`: The trace level.
 - `msg: String`: The content of the trace message.
-- `module: String`: The module where the trace message originated. By default, it is set to "unknown."
-- `function_name: String`: The name of the function that generated the trace message. By default, it is set to "unknown."
+- `module: String`: The module where the trace message originated.
+- `function_name: String`: The name of the function that generated the trace message.
 - `timestamp: String`: The timestamp of when the trace message was created. It is initialized with the current system datetime.
 - `thread_id: int`: The ID of the thread associated with the trace message. It is initialized to the thread id the function that emitted the trace is running in.
  
